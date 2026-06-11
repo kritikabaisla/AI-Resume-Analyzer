@@ -11,62 +11,102 @@ The application extracts text from uploaded resumes, identifies technical skills
 ## Features
 
 📄 Upload Resume (PDF)
+
 🔍 Automatic Skill Detection
+
 📊 Resume Score Calculation
+
 💼 Multiple Career Recommendations
+
 ⚠ Missing Skills Identification
+
 📚 Course Recommendations
+
 🏆 Strength Analysis
+
 📈 Improvement Suggestions
+
 🎈 Success Celebration for Strong Profiles
+
 🌐 Web-based Interface using Streamlit
 
 ## Technologies Used
 
 Python
+
 Streamlit
+
 PDFPlumber
 
 ## How It Works
 
 Upload a resume in PDF format.
+
 The application extracts text from the document.
+
 Skills are detected using predefined skill matching.
+
 A resume score is generated.
+
 Suitable job roles are recommended.
+
 Missing skills are identified.
+
 Relevant courses are suggested.
+
 A profile analysis report is displayed.
 
 ## Supported Skills
 
 Python
+
 Java
+
 SQL
+
 Machine Learning
+
 Excel
+
 HTML
+
 CSS
+
 JavaScript
+
 Power BI
+
 Pandas
+
 Tableau
+
 NumPy
+
 Deep Learning
 
 ## Recommended Roles
 
 Depending on detected skills, the system can recommend:
+
 Data Analyst
+
 Data Scientist
+
 Python Developer
+
 Java Developer
 
 ## Future Enhancements
 
 AI-powered resume feedback
+
 ATS Resume Scoring
+
 Machine Learning-based role prediction
+
 Real course links
+
 Resume improvement suggestions using LLMs
+
 Authentication and user profiles
+
