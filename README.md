@@ -1,14 +1,14 @@
-📄 AI Resume Analyzer
+# 📄 AI Resume Analyzer
 
 Access the Project
 https://ai-resume-analyzer-kfa2rfmbtuhwqpfynekzgd.streamlit.app/
 
-Overview
+## Overview
 
 AI Resume Analyzer is a Streamlit-based web application that analyzes resumes in PDF format and provides career insights based on detected skills.
 The application extracts text from uploaded resumes, identifies technical skills, calculates a resume score, recommends suitable job roles, highlights missing skills, suggests learning resources, and provides profile analysis.
 
-Features
+## Features
 
 📄 Upload Resume (PDF)
 🔍 Automatic Skill Detection
@@ -21,13 +21,13 @@ Features
 🎈 Success Celebration for Strong Profiles
 🌐 Web-based Interface using Streamlit
 
-Technologies Used
+## Technologies Used
 
 Python
 Streamlit
 PDFPlumber
 
-How It Works
+## How It Works
 
 Upload a resume in PDF format.
 The application extracts text from the document.
@@ -38,7 +38,7 @@ Missing skills are identified.
 Relevant courses are suggested.
 A profile analysis report is displayed.
 
-Supported Skills
+## Supported Skills
 
 Python
 Java
@@ -54,7 +54,7 @@ Tableau
 NumPy
 Deep Learning
 
-Recommended Roles
+## Recommended Roles
 
 Depending on detected skills, the system can recommend:
 Data Analyst
@@ -62,7 +62,7 @@ Data Scientist
 Python Developer
 Java Developer
 
-Future Enhancements
+## Future Enhancements
 
 AI-powered resume feedback
 ATS Resume Scoring
